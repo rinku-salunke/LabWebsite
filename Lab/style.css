@@ -981,3 +981,31 @@ body {
     .hero-buttons { flex-direction: column; gap: 1rem; width: 100%; }
     .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
 }
+/* Mobile Optimization: Force Hero to fit on one screen */
+@media (max-width: 768px) {
+    .hero {
+        min-height: 85vh; /* Limits the hero section to 85% of mobile screen height */
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .hero-container {
+        gap: 10px; /* Reduces space between text and image */
+    }
+
+    .banner-wrapper-premium {
+        max-width: 320px; /* Makes the image smaller on phones */
+    }
+
+    .banner-frame {
+        height: 300px; /* Shrinks the fixed image height */
+    }
+
+    .main-heading {
+        font-size: 1.5rem; /* Makes text smaller to prevent overflow */
+    }
+    
+    .sub-text {
+        font-size: 0.9rem;
+    }
+}
